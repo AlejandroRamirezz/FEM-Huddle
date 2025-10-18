@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./dist/output.css" rel="stylesheet" />
+    <!-- Command to start watch and keep all the bacground processes running, run it every time you start work -->
+    <!-- npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch -->
+    <title>Huddle</title>
+  </head>
+  <body
+    class="bg-[#674BB1] bg-no-repeat bg-top bg-[url('/images/bg-mobile.svg')] bg-[length:100%_50%] md:bg-[url('/images/bg-desktop.svg')] h-screen md:bg-cover"
+  >
+    <div
+      class="flex flex-col items-center justify-start mx-auto gap-6 w-full max-w-md md:max-w-7xl"
+    >
+      <!-- top/logo section -->
+      <div class="flex w-full items-start pt-8 pl-8">
+        <!-- logo -->
+        <img src="images/logo.svg" alt="Huddle Image" class="h-8" />
+      </div>
+
+      <!-- Content contaienr -->
+      <div
+        class="flex flex-col items-center w-full justify-start md:flex-row h-140 md:gap-24"
+      >
+        <!-- Image container -->
+        <div class="flex items-center justify-center w-full md:w-1/2 pt-18">
+          <img
+            src="/images/illustration-mockups.svg"
+            alt="illustration-mockups"
+            class="w-78 md:w-full"
+          />
+        </div>
+        <!-- Text and CTA container -->
+        <div
+          class="flex flex-col w-full gap-6 py-12 max-w-sm md:max-w-lg md:pt-36"
+        >
+          <!-- Title -->
+          <div class="flex items-center w-full">
+            <h1
+              class="text-2xl text-white font-semibold tracking-wider capitalize text-center md:text-left md:text-4xl mx-auto md:mx-0"
+            >
+              Build the community <br />
+              your fans will love
+            </h1>
+          </div>
+          <!-- Text -->
+          <div class="flex items-center justify-center w-full">
+            <p
+              class="text-lg text-center text-gray-300/80 md:text-left md:text-xl"
+            >
+              Huddle re-imagines the way we build communities. You have a voice,
+              but so does your audience. Create connections with your users as
+              you engage in genuine discussion.
+            </p>
+          </div>
+
+          <!-- Button -->
+          <div class="flex justify-center md:justify-start w-full">
+            <button
+              class="py-3 px-24 bg-white rounded-full w-fit shadow-md shadow-[#332166] text-[#674BB1] hover:text-white hover:bg-[#E980E7] transition duration-300 cursor-pointer"
+            >
+              Register
+            </button>
+          </div>
+
+          <!-- Socials -->
+          <div
+            class="flex w-full items-center justify-center gap-4 md:justify-end md:items-end pt-12 md:translate-y-36 md:translate-x-12"
+          >
+            <!-- Facebook -->
+            <a
+              href="#"
+              class="p-3 md:p-2 rounded-full border border-white text-white hover:text-[#E980E7] hover:border-[#E980E7] transition duration-300"
+              aria-label="Facebook"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4 md:w-6 md:h-6"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-3h2.4V9.5c0-2.4 1.4-3.8 3.6-3.8 1 0 2 .1 2 .1v2.3h-1.1c-1.1 0-1.5.7-1.5 1.4V12H16l-.4 3h-2.2v7A10 10 0 0 0 22 12z"
+                />
+              </svg>
+            </a>
+
+            <!-- Twitter -->
+            <a
+              href="#"
+              class="p-3 md:p-2 rounded-full border border-white text-white hover:border-[#E980E7] hover:text-[#E980E7] transition duration-300"
+              aria-label="Twitter"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4 md:w-6 md:h-6"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M22.46 6c-.77.35-1.6.59-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.56 8.56 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.28 3.9 12.15 12.15 0 0 1-8.83-4.48 4.28 4.28 0 0 0 1.32 5.71 4.25 4.25 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.32 4.32 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97 8.6 8.6 0 0 1-5.33 1.84A8.83 8.83 0 0 1 2 19.54a12.13 12.13 0 0 0 6.56 1.92c7.87 0 12.17-6.52 12.17-12.17l-.01-.55A8.72 8.72 0 0 0 22.46 6z"
+                />
+              </svg>
+            </a>
+
+            <!-- Instagram -->
+            <a
+              href="#"
+              class="p-3 md:p-2 rounded-full border border-white text-white hover:border-[#E980E7] hover:text-[#E980E7] transition duration-300"
+              aria-label="Instagram"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4 md:w-6 md:h-6"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.4.5.6.3 1 .6 1.5 1.1.5.5.8.9 1.1 1.5.2.5.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.5 2.4-.3.6-.6 1-1.1 1.5-.5.5-.9.8-1.5 1.1-.5.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.4-.5a4 4 0 0 1-1.5-1.1A4 4 0 0 1 2.8 19c-.2-.5-.4-1.2-.5-2.4C2.2 15.3 2.2 14.9 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.5-2.4A4 4 0 0 1 4.3 3.2 4 4 0 0 1 5.8 2.1c.5-.2 1.2-.4 2.4-.5C9.4 1.5 9.8 1.5 13 1.5zm0 2c-3.1 0-3.4 0-4.7.1-1 .1-1.5.2-1.9.4-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.2.4-.3.9-.4 1.9-.1 1.3-.1 1.6-.1 4.7s0 3.4.1 4.7c.1 1 .2 1.5.4 1.9.2.5.4.8.7 1.1.3.3.6.5 1.1.7.4.2.9.3 1.9.4 1.3.1 1.6.1 4.7.1s3.4 0 4.7-.1c1-.1 1.5-.2 1.9-.4.5-.2.8-.4 1.1-.7.3-.3.5-.6.7-1.1.2-.4.3-.9.4-1.9.1-1.3.1-1.6.1-4.7s0-3.4-.1-4.7c-.1-1-.2-1.5-.4-1.9-.2-.5-.4-.8-.7-1.1-.3-.3-.6-.5-1.1-.7-.4-.2-.9-.3-1.9-.4-1.3-.1-1.6-.1-4.7-.1zm0 3.8a6 6 0 1 1 0 12.1 6 6 0 0 1 0-12.1zm0 9.8a3.8 3.8 0 1 0 0-7.6 3.8 3.8 0 0 0 0 7.6zm4.9-10.9a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
